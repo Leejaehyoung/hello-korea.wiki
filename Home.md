@@ -12,5 +12,4 @@ public class HelloKorea {
 		System.out.println("Hello Korea");
 	}
 }
-
 ```
